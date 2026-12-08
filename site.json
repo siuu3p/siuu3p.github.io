@@ -1,0 +1,551 @@
+{
+  "name": "Dennis Dionisio",
+  "tagline": "Remote Operations & Automation Specialist",
+  "description": "Dennis Dionisio helps remote teams with admin, data operations and workflow automation using Excel, Google Sheets, n8n, Zapier and Notion.",
+  "lang": "en",
+  "preset": "clinical-clean",
+  "url": "https://siuu3p.github.io",
+  "og_image": "img/loadmap.jpg",
+  "nav": [
+    {"label": "Work", "href": "/#work"},
+    {"label": "Services", "href": "/services"},
+    {"label": "About", "href": "/about"},
+    {"label": "Contact", "href": "/#contact"}
+  ],
+  "nav_cta": {"label": "Resume (PDF)", "href": "https://drive.google.com/file/d/1HQTvtf0dCeTZr00qHMXuj3umdAXq-inb/"},
+  "business": {
+    "type": "ProfessionalService",
+    "email": "dldionisio03@gmail.com",
+    "same_as": ["https://www.linkedin.com/in/dldionisio", "https://github.com/siuu3p"]
+  },
+  "footer": {
+    "text": "Admin, data operations and workflow automation for remote teams. Iloilo City, Philippines (UTC+8).",
+    "columns": [
+      {"title": "Site", "links": [
+        {"label": "Work", "href": "/#work"},
+        {"label": "Services", "href": "/services"},
+        {"label": "About", "href": "/about"},
+        {"label": "Contact", "href": "/#contact"}
+      ]}
+    ],
+    "social": [
+      {"label": "LinkedIn", "href": "https://www.linkedin.com/in/dldionisio"},
+      {"label": "GitHub", "href": "https://github.com/siuu3p"},
+      {"label": "Email", "href": "mailto:dldionisio03@gmail.com"}
+    ]
+  },
+  "pages": [
+    {
+      "path": "/",
+      "title": "Dennis Dionisio | Remote Operations & Automation Specialist",
+      "blocks": [
+        {
+          "type": "hero",
+          "eyebrow": "Remote Operations & Automation",
+          "headline": "Admin, data operations and workflow automation for remote teams",
+          "subhead": "I'm Dennis, a Computer Engineering graduate with about 10 years of operations and program coordination. I keep teams accurate and organized with spreadsheets, n8n, Zapier and Notion.",
+          "cta": {"label": "See my work", "href": "#work"},
+          "cta_secondary": {"label": "Get in touch", "href": "#contact"},
+          "note": "Iloilo City, Philippines (UTC+8). Available for US, UK and AU hours.",
+          "image": {"src": "img/headshot.jpg", "alt": "Portrait of Dennis Dionisio"}
+        },
+        {
+          "type": "stats",
+          "items": [
+            {"value": "10 yrs", "label": "of operations and program coordination"},
+            {"value": "1,000+", "label": "people reached through training"},
+            {"value": "20+", "label": "partner relationships managed"},
+            {"value": "300+", "label": "attendee event led"}
+          ]
+        },
+        {
+          "type": "features",
+          "id": "work",
+          "eyebrow": "Portfolio",
+          "title": "Selected work",
+          "intro": "Each project shows the problem, what I built, the tools I used and the results.",
+          "variant": "cards",
+          "columns": 3,
+          "items": [
+            {"title": "Workers' Comp RFA Form Filler", "text": "Fills the 70-field California DWC RFA PDF entirely in the browser, so no patient data leaves the computer. [Read the case study](/work/rfa-form-filler)"},
+            {"title": "Iloilo City Load Dropping Map", "text": "197 outages across 31 feeders, replayed on a live map with a heatmap of all 180 barangays. [Read the case study](/work/iloilo-load-dropping-map)"},
+            {"title": "Lead Intake Automation", "text": "An n8n workflow that cleans each lead, checks for duplicates, logs it to Sheets and Notion, and replies by Gmail. [Read the case study](/work/lead-intake-automation)"},
+            {"title": "Operations KPI Dashboard", "text": "A one-page Google Sheets dashboard for a small café: sales, average order value, daily targets and four charts. [Read the case study](/work/operations-kpi-dashboard)"},
+            {"title": "Notion Operations Hub", "text": "Linked Projects, Tasks, SOP Library and Meeting Notes databases with progress rollups and due-date formulas. [Read the case study](/work/notion-operations-hub)"},
+            {"title": "Café POS System", "text": "A point-of-sale web app for small cafés with an order-completed webhook for n8n or Zapier. In progress. [Read the case study](/work/cafe-pos-system)"}
+          ]
+        },
+        {
+          "type": "split",
+          "eyebrow": "Passion project",
+          "title": "Liturgical Bible Study Guides",
+          "body": "Things I build on my own time for causes I care about.\n\nA free website of verse-by-verse Sunday study guides in English and Tagalog. A weekly Claude Code routine drafts each guide, and nothing goes public until I review it.",
+          "cta": {"label": "Read the case study", "href": "/work/liturgical-bible-study"},
+          "image": {"src": "img/bible-home.jpg", "alt": "Home page of the Liturgical Bible Study site showing this Sunday's guide"}
+        },
+        {
+          "type": "split",
+          "reverse": true,
+          "eyebrow": "Services",
+          "title": "What I can help with",
+          "body": "- Admin and virtual assistant support\n- Data entry, cleanup and quality checks (50 WPM, Excel and Google Sheets)\n- Workflow automation with n8n and Zapier\n- CRM and database cleanup\n- SOP writing and process documentation\n- Notion systems for teams and programs\n- AI data annotation and review",
+          "cta": {"label": "See all services", "href": "/services"},
+          "panel": {"value": "1 day", "label": "I reply to new enquiries within one business day."}
+        },
+        {
+          "type": "contact",
+          "id": "contact",
+          "eyebrow": "Get in touch",
+          "title": "Let's work together",
+          "text": "I'm open to remote admin, data operations, operations support and workflow automation roles. [View my resume (PDF)](https://drive.google.com/file/d/1HQTvtf0dCeTZr00qHMXuj3umdAXq-inb/)",
+          "email": "dldionisio03@gmail.com",
+          "phone": "+63 906 412 0339",
+          "hours": "Iloilo City, Philippines (UTC+8). Available for US, UK or AU business hours. WhatsApp on the number above.",
+          "subject": "Hello Dennis"
+        }
+      ]
+    },
+    {
+      "path": "/about",
+      "title": "About Dennis Dionisio",
+      "description": "Background, experience, education and certifications of Dennis Dionisio, remote operations and automation specialist.",
+      "blocks": [
+        {
+          "type": "hero",
+          "compact": true,
+          "eyebrow": "About",
+          "headline": "Ten years of operations, now for remote teams",
+          "subhead": "I set up a cooperative's daily operations from scratch, then spent four years coordinating programs, partners and training for a foundation."
+        },
+        {
+          "type": "text",
+          "title": "Background",
+          "body": "I'm a Computer Engineering graduate with about 10 years of experience in program coordination, operations and community development. I set up a consumers cooperative's daily operations from scratch and served as its General Manager, then spent four years coordinating programs, partners and training for a foundation. Now I bring that operations experience to remote work, using advanced Excel and Google Sheets, n8n and Zapier automation, and Notion to keep work accurate, organized and running smoothly.\n\nI'm looking for a long-term remote role in admin support, data operations or workflow automation, ideally with a small team or startup in the US, UK or Australia. I do my best work where responsibilities are clearly written down, accuracy matters, and there's room to keep improving how things get done."
+        },
+        {
+          "type": "text",
+          "id": "experience",
+          "title": "Experience",
+          
+          "body": "### Basketball Video Analyst (Contractor)\nFull Court Analytics (Remote), Oct 2026 to present\n\n- Break down full games in a web-based annotation tool, logging stats, lineups and substitutions\n- Deliver each breakdown within a 24-hour turnaround\n- Receive and apply reviewer feedback through Slack\n\n### Program Coordinator\nLive Christ Share Christ Foundation Inc. (Live the Word), Jan 2022 to Jun 2026\n\n- Coordinated an 8-person team and led the monthly team alignment\n- Managed 20+ partner relationships, keeping donation records and communication logs up to date\n- Created training materials and ran train-the-trainer sessions, reaching more than 1,000 participants\n- Delivered talks to groups ranging from a dozen to over a thousand people\n- Set up stakeholder meetings and led an event with more than 300 attendees\n- Managed the team's social media and website with a content calendar, and reported engagement insights for mid-year and year-end evaluations\n\n### General Manager\nNo One in Need Consumers Cooperative, Jun 2020 to Mar 2021\n\n- Helped set up the cooperative and built its daily operations\n- Served 100 members and built the member database\n- Handled inventory, sales, invoicing and procurement\n- Negotiated with suppliers by message and phone\n- Presented operations reports at the general assembly\n\n### Community Development Officer\nNo One in Need Foundation Inc., Jul 2016 to Dec 2021\n\n- Coordinated with 10 to 50 communities, barangays and stakeholders on community programs\n- Handled time-sensitive field work with local government units, general operations and program reporting\n- Designed Canva posters, graphics and announcements, and managed the foundation's social media and website"
+        },
+        {
+          "type": "text",
+          "title": "Education",
+          "body": "### BS Computer Engineering\nPolytechnic University of the Philippines, Sta. Mesa, Manila"
+        },
+        {
+          "type": "text",
+          "id": "certifications",
+          "title": "Certifications and training",
+          "body": "- [FDE Academy Level 1 Foundations, Cohort 1](https://fde-academy-attendee-kit.amihan.net/credentials/849ff266-b11d-4e03-b707-fa3bbf359e11), Amihan FDE Academy (Dec 2026, valid until Dec 2027; certificate no. AFDE-L1-C1-0008)\n- **Amihan FDE Academy, Cohort 1 (Scholar)**, Amihan Global Strategies (Nov to Dec 2026): four hands-on onsite sessions in Makati with Claude, Claude Code, MCP and Hermes Agent. On [Ami](https://github.com/DavidBatoDev/ami-inclusive-ai-education), our team of 5's AI agent platform for inclusive AI education, I built the landing page with Claude Code and co-presented our Hermes Agent and Telegram integration. Separately, I built AI Inclusivity, a beginner AI lesson for students with no coding or math, in plain English and Filipino.\n- [Data Analysis in Google Sheets](https://www.datacamp.com/completed/statement-of-accomplishment/course/3d8bf64e198ccc9bb236fdc3ae7eac34e0e56596), DataCamp (Nov 2026)\n- [Introduction to Google Sheets](https://www.datacamp.com/completed/statement-of-accomplishment/course/1feeb446d83a9a62bae61b5018ed414f8d4847d7), DataCamp (Nov 2026)\n- [EF SET English Certificate, C1 Advanced](https://cert.efset.org/en/kzCsDH), EF SET (Oct 2026)\n- [L1 Xero Certified Associate](https://learning.central.xero.com/student/award/i5GHT5gW3RxcNYsKGkxzzpUu), Xero (Sep 2026)\n- [Intermediate SQL](https://www.datacamp.com/completed/statement-of-accomplishment/course/94f3cc472c7ac58f687425f6b3672763de540ba7), DataCamp (Aug 2026)\n- [Introduction to SQL](https://www.datacamp.com/statement-of-accomplishment/course/e60bacfea7921f6859acb838be3529d6db74f67c), DataCamp (Aug 2026)\n- [Deloitte Australia Data Analytics Job Simulation](https://www.theforage.com/completion-certificates/9PBTqmSxAf6zZTseP/io9DzWKe3PTsiS6GG_9PBTqmSxAf6zZTseP_6a887c7b841fdedde7b6a7d0_1787333483873_completion_certificate.pdf), Forage (Aug 2026)\n- [Claude Code 101](https://verify.skilljar.com/c/wefmazgfczma), Anthropic (Aug 2026)\n- [Claude 101](https://verify.skilljar.com/c/uhmehjeamycu), Anthropic (Jul 2026)"
+        },
+        {
+          "type": "features",
+          "id": "skills",
+          "eyebrow": "Tools and skills",
+          "title": "What I work with",
+          "variant": "cards",
+          "columns": 3,
+          
+          "items": [
+            {"title": "Spreadsheets and data", "text": "Advanced Excel and Google Sheets: pivot tables, XLOOKUP, INDEX-MATCH, data validation. Data entry (50 WPM), cleanup and records. Tableau. Xero (L1 Certified)."},
+            {"title": "Automation", "text": "n8n and Zapier: webhooks, JSON, OAuth connections. n8n connected to Google Sheets, Gmail and the Notion API, with error alerts."},
+            {"title": "AI assistants and agents", "text": "Claude, ChatGPT, Gemini. AI agents with Claude, MCP and Hermes Agent, trained hands-on at Amihan FDE Academy."},
+            {"title": "AI-assisted app building", "text": "Claude Code (React, Next.js, TypeScript, PostgreSQL, Supabase), Base44 and Replit, all built with AI assistance."},
+            {"title": "Productivity and collaboration", "text": "Notion (relations, rollups, formulas), Trello, Slack, Calendly, Zoom, Loom, Google Workspace, Microsoft Office, Canva, WordPress, GitHub, Docker."},
+            {"title": "Core skills", "text": "Operations and admin support, program and partner coordination, training design and facilitation, SOPs and process documentation. Currently learning SQL and Python."}
+          ]
+        },
+        {
+          "type": "cta",
+          "title": "Want to see how I work?",
+          "text": "Each case study walks through the problem, what I built and the results.",
+          "cta": {"label": "See my work", "href": "/#work"}
+        }
+      ]
+    },
+    {
+      "path": "/services",
+      "title": "Services | Dennis Dionisio",
+      "description": "Admin support, data entry and quality, workflow automation, CRM cleanup, SOP writing and Notion systems for remote teams.",
+      "blocks": [
+        {
+          "type": "hero",
+          "compact": true,
+          "eyebrow": "Services",
+          "headline": "What I can help your team with",
+          "subhead": "Available for full-time or part-time remote roles and project work."
+        },
+        {
+          "type": "features",
+          "variant": "rows",
+          "title": "Six kinds of work I take off your desk",
+          "items": [
+            {"title": "Admin and virtual assistant support", "text": "Inboxes, calendars, scheduling, data entry, document preparation and day-to-day follow-ups, so your team can focus on its core work."},
+            {"title": "Data entry and data quality", "text": "Entering, cleaning and checking data in Excel and Google Sheets, with validation, lookups and pivot tables to catch errors."},
+            {"title": "Workflow automation", "text": "Repetitive tasks automated with n8n and Zapier: forms, email, Google Sheets and Notion connected so updates flow without copy-pasting."},
+            {"title": "CRM and database cleanup", "text": "Duplicates removed, fields standardized and data organized. I have kept records for a 100-member cooperative and 20+ partners."},
+            {"title": "SOP writing", "text": "The way your team works, turned into clear step-by-step SOPs with checklists, so new team members get up to speed faster."},
+            {"title": "Notion systems", "text": "Notion workspaces for task tracking, SOP libraries, meeting notes and project management, set up to fit how your team works."}
+          ]
+        },
+        {
+          "type": "features",
+          "variant": "plain",
+          
+          "eyebrow": "Ways to work together",
+          "title": "Pick the setup that fits",
+          "intro": "I work fully remote from Iloilo City (UTC+8) and keep in touch through Slack, email or Zoom.",
+          "items": [
+            {"title": "Full-time remote role", "text": "40 hours a week as part of your team, covering US, UK or AU business hours."},
+            {"title": "Part-time support", "text": "A set number of hours each week for admin, data or automation work."},
+            {"title": "One-off projects", "text": "A single fixed piece of work, like a database cleanup, an n8n or Zapier workflow, an SOP pack or a Notion workspace."}
+          ]
+        },
+        {
+          "type": "cta",
+          "title": "Let's talk",
+          "text": "Send me a short note about what you need, and I'll reply within one business day.",
+          "cta": {"label": "Email me", "href": "mailto:dldionisio03@gmail.com"}
+        }
+      ]
+    },
+    {
+      "path": "/work/rfa-form-filler",
+      "title": "Workers' Comp RFA Form Filler | Dennis Dionisio",
+      "description": "A privacy-first tool that fills the 70-field California DWC Request for Authorization PDF in the browser.",
+      "blocks": [
+        {
+          "type": "hero",
+          "compact": true,
+          "eyebrow": "Case study: Automation, Web App",
+          "headline": "Workers' Comp RFA Form Filler",
+          "subhead": "A tool that fills the 70-field California DWC Request for Authorization PDF. First built with Zapier and PDF.co, then rebuilt to run offline after I found both services keep submitted data.",
+          "cta": {"label": "Live demo", "href": "https://siuu3p.github.io/rfa-form-filler/"},
+          "cta_secondary": {"label": "View the code", "href": "https://github.com/siuu3p/rfa-form-filler"},
+          "note": "Use fake data in the demo. Built with AI assistance."
+        },
+        {
+          "type": "split",
+          "title": "The problem",
+          "body": "A client needed to fill out the California Division of Workers' Compensation Request for Authorization (DWC Form RFA) faster. It is a 70-field PDF filled out by hand for every treatment request.\n\nThe forms contain patient health information, so where the data goes matters.",
+          "panel": {"value": "70 / 70", "label": "PDF fields tested and filled correctly with dummy data."}
+        },
+        {
+          "type": "split",
+          "reverse": true,
+          "title": "What I built",
+          "body": "**Version 1: cloud automation.** A Zapier form collects all 70 fields and sends them to PDF.co, which fills the official PDF. I mapped and checked every field against the PDF's field names.\n\n**Version 2: offline browser tool.** Zapier keeps run data for about 29 to 69 days, PDF.co keeps output files and logs, and neither is covered for HIPAA on the plans in use. So I rebuilt it as a single HTML file that fills the PDF in the browser.\n\n- One self-contained file that works offline with no install\n- All 70 fields in 7 sections, with treatment rows laid out like the paper form\n- Length limits read from the PDF itself, so a fill cannot fail on oversized input\n- A Save defaults button that never saves patient fields",
+          "image": {"src": "img/rfa-form.jpg", "alt": "The RFA form filler showing request type, employee and physician sections, filled with fake data"}
+        },
+        {
+          "type": "split",
+          "title": "How it works",
+          "body": "The user opens the file in Chrome or Edge, fills in the form and clicks Download. The page loads the blank RFA template built into the file, writes each value into the matching PDF field, and saves a PDF named with the employee's last name and the date.\n\nNo server is involved and there are no network requests.\n\n### Tools\nZapier Forms and PDF.co (version 1). HTML, JavaScript and pdf-lib (version 2). Claude Code for AI-assisted development. Google Drive for delivery and GitHub Pages for the public demo.",
+          "image": {"src": "img/rfa-pdf.jpg", "alt": "The filled DWC Form RFA PDF with fake sample data"}
+        },
+        {
+          "type": "text",
+          "title": "Results",
+          
+          "body": "- Tested with dummy data: all 70 values landed in the correct PDF fields, and the page made no outside network requests\n- Found and fixed two issues during testing: a field-length limit in the PDF, and an input-naming bug that shifted values into the wrong fields\n- Delivered to the client as a single file through Google Drive\n- Key lesson: check vendor data retention before sending sensitive data through automation tools"
+        },
+        {
+          "type": "cta",
+          "title": "See more of my work",
+          "text": "Automation, dashboards, Notion systems and web apps.",
+          "cta": {"label": "Back to all work", "href": "/#work"}
+        }
+      ]
+    },
+    {
+      "path": "/work/iloilo-load-dropping-map",
+      "title": "Iloilo City Load Dropping Map | Dennis Dionisio",
+      "description": "An interactive map that replays 197 power outages across 31 feeders in Iloilo City and shows hours without power for all 180 barangays.",
+      "blocks": [
+        {
+          "type": "hero",
+          "compact": true,
+          "eyebrow": "Passion project: Web App, Dashboard",
+          "headline": "Iloilo City Load Dropping Map",
+          "subhead": "An interactive satellite map that replays 197 power outages across 31 feeders in Iloilo City (Aug 27 to Sep 15, 2026) and shows how many hours each of the 180 barangays went dark.",
+          "cta": {"label": "Open the live map", "href": "https://siuu3p.github.io/iloilo-load-dropping-map/"},
+          "cta_secondary": {"label": "View the code", "href": "https://github.com/siuu3p/iloilo-load-dropping-map"},
+          "note": "Built with AI assistance."
+        },
+        {
+          "type": "split",
+          "title": "The problem",
+          "body": "From Aug 27 to Sep 15, 2026, MORE Power ran manual load dropping across Iloilo City.\n\nThe schedule lived in Facebook posts, one feeder at a time. Nobody could see which barangays were dark, for how long, or which areas were hit the hardest.",
+          "panel": {"value": "197", "label": "outages across 31 feeders, mapped to all 180 barangays."}
+        },
+        {
+          "type": "split",
+          "reverse": true,
+          "title": "What I built",
+          "body": "A single-page map that turns those posts into a replay and a heatmap. I gathered the data, planned the features, directed the build in Claude Code, and tested and published it.\n\n- Live replay: feeders go dark on the clock, with elapsed time per feeder\n- Heatmap: hours each barangay had a feeder dark, for the whole period or up to the playhead\n- Barangay search and shareable links that reopen the same time, feeder and view\n- CSV export and a Hiligaynon language toggle\n- A live volunteer feed from a Google Form and Sheet, with no rebuild needed",
+          "image": {"src": "img/loadmap.jpg", "alt": "Heatmap of Iloilo City barangays with the replay timeline and the list of feeders offline"}
+        },
+        {
+          "type": "steps",
+          "title": "How it works",
+          "items": [
+            {"title": "Log", "text": "Outages are logged in an Excel workbook as date, feeder, time off and time on."},
+            {"title": "Check", "text": "An importer turns the workbook into data and flags rows where the times do not add up."},
+            {"title": "Build", "text": "A build script packs the data, map and imagery into one 2.7 MB HTML file that works offline."},
+            {"title": "Merge", "text": "On load, the page reads a published Google Sheet and merges in volunteer reports."}
+          ]
+        },
+        {
+          "type": "text",
+          "title": "Tools and results",
+          
+          "body": "### Tools\nLeaflet with Esri satellite imagery, PSA barangay boundaries and OpenStreetMap substations. Python (build script and importer, standard library only). Excel, Google Forms and Sheets. Claude Code. GitHub Pages.\n\n### Results\n- 197 outages across 31 feeders mapped to all 180 barangays\n- One self-contained file that works offline, except for web fonts\n- Live and public on GitHub Pages"
+        },
+        {
+          "type": "cta",
+          "title": "See more of my work",
+          "text": "Automation, dashboards, Notion systems and web apps.",
+          "cta": {"label": "Back to all work", "href": "/#work"}
+        }
+      ]
+    },
+    {
+      "path": "/work/lead-intake-automation",
+      "title": "Lead Intake Automation | Dennis Dionisio",
+      "description": "An n8n workflow that cleans form leads, checks for duplicates, logs them to Google Sheets and Notion, and sends a Gmail auto-reply.",
+      "blocks": [
+        {
+          "type": "hero",
+          "compact": true,
+          "eyebrow": "Case study: Automation",
+          "headline": "Lead Intake Automation (n8n to Google Sheets and Notion)",
+          "subhead": "An n8n workflow that cleans each form lead, checks for duplicates, logs it to Google Sheets and Notion, sends a Gmail auto-reply, and alerts the owner about high-budget leads.",
+          "cta": {"label": "Workflow file and setup guide", "href": "https://github.com/siuu3p/n8n-workflows/tree/main/lead-intake-automation"}
+        },
+        {
+          "type": "split",
+          "title": "The problem",
+          "body": "When leads arrive through a web form, someone has to copy each one into a spreadsheet and a tracker, check whether that person has already enquired, reply to them, and flag the big opportunities.\n\nDone by hand, this is slow, easy to forget, and produces duplicate and messy records.",
+          "panel": {"value": "~5 min", "label": "of manual work saved per lead (estimated)."}
+        },
+        {
+          "type": "split",
+          "reverse": true,
+          "title": "What I built",
+          "body": "A self-hosted n8n workflow that handles every form submission from start to finish:\n\n- Cleans the data: trims spaces, proper-cases names, lowercases emails, strips phone formatting\n- Adds a Lead ID, a timestamp, a New status and a priority based on budget\n- Checks the Google Sheets lead log for the same email first\n- Logs new leads to Google Sheets and creates a page in a Notion Leads database\n- Sends the lead a Gmail auto-reply, and emails me when the budget is $1000 or more\n- Flags repeat submissions as duplicates without sending more emails\n- Sends an error alert through a separate Error Trigger workflow if any step fails",
+          "image": {"src": "img/lead-workflow.jpg", "alt": "The Lead Intake workflow on the n8n canvas"}
+        },
+        {
+          "type": "text",
+          "title": "How it works",
+          "body": "Form submitted, data cleaned, email looked up in Google Sheets. If new: row added to Google Sheets, page created in Notion, auto-reply sent, owner alerted if high priority. If duplicate: row added with Duplicate = Yes, and nothing else runs.\n\n### Tools\nn8n (self-hosted in Docker), Google Sheets, Notion and Gmail."
+        },
+        {
+          "type": "text",
+          "title": "Results",
+          
+          "body": "Tested with three cases, all passing:\n\n1. New lead with a low budget: sheet row, Notion page and auto-reply, with no owner alert\n2. New lead with a high budget: the same, plus the owner alert\n3. Repeat email: a sheet row flagged as a duplicate only"
+        },
+        {
+          "type": "cta",
+          "title": "See more of my work",
+          "text": "Automation, dashboards, Notion systems and web apps.",
+          "cta": {"label": "Back to all work", "href": "/#work"}
+        }
+      ]
+    },
+    {
+      "path": "/work/operations-kpi-dashboard",
+      "title": "Operations KPI Dashboard | Dennis Dionisio",
+      "description": "A one-page Google Sheets KPI dashboard for a small café, built on one month of labeled sample orders.",
+      "blocks": [
+        {
+          "type": "hero",
+          "compact": true,
+          "eyebrow": "Case study: Dashboard",
+          "headline": "Operations KPI Dashboard",
+          "subhead": "A Google Sheets KPI dashboard for a small café: sales, orders, average order value, daily target tracking, and breakdowns by category, payment method, staff and weekday.",
+          "cta": {"label": "Open the dashboard", "href": "https://docs.google.com/spreadsheets/d/1eJBettns2CTwpzVeY7FFg70rEu1w_T9h2KJ9S-WAawU/edit"},
+          "note": "All data in this dashboard is sample data, not a real business."
+        },
+        {
+          "type": "split",
+          "title": "The problem",
+          "body": "A small café owner needs to see how the month went without digging through order records: total sales, how many days hit the daily target, which categories sell, how customers pay, and which days and staff are busiest.",
+          "panel": {"value": "116", "label": "sample orders for October 2026, labeled as made-up data in the file."}
+        },
+        {
+          "type": "split",
+          "reverse": true,
+          "title": "What I built",
+          "body": "A one-page KPI dashboard in Google Sheets.\n\n- Key figures: total sales, orders, average order value, items sold, average daily sales, days on target and best sales day\n- Daily sales against a target the owner can change\n- Breakdowns by category, payment method, staff and weekday\n- Four charts: daily sales vs target, and sales by category, payment method and weekday",
+          "image": {"src": "img/kpi-dashboard.png", "alt": "The café KPI dashboard in Google Sheets with key figures and breakdown tables"}
+        },
+        {
+          "type": "split",
+          "title": "How it works",
+          "body": "1. **Orders tab:** one row per order with date, product, category, quantity, price, payment method and staff. The order total is a formula.\n2. **Dashboard tab:** every number is a formula over the Orders tab, with open-ended ranges, so new orders count as soon as they are added.\n3. **Input:** the daily sales target sits in one labeled cell. Changing it updates the target line, the days-on-target count and the chart.\n\n### Tools\nGoogle Sheets: SUMIFS, COUNTIF, SORT, UNIQUE, FILTER, INDEX-MATCH and native charts.",
+          "image": {"src": "img/kpi-graphs.png", "alt": "Four charts: daily sales vs target, sales by category, payment method and weekday"}
+        },
+        {
+          "type": "text",
+          "title": "Results",
+          
+          "body": "- Every figure was checked against an independent calculation of the same sample data: total sales, order count, items sold, category totals and days on target all matched\n- With the sample target of $25 per day, the dashboard shows 15 of 31 days on target (48.4%), with coffee making up 54.8% of sales"
+        },
+        {
+          "type": "cta",
+          "title": "See more of my work",
+          "text": "Automation, dashboards, Notion systems and web apps.",
+          "cta": {"label": "Back to all work", "href": "/#work"}
+        }
+      ]
+    },
+    {
+      "path": "/work/notion-operations-hub",
+      "title": "Notion Operations Hub | Dennis Dionisio",
+      "description": "A Notion workspace for a small program team with linked Projects, Tasks, SOP Library and Meeting Notes databases.",
+      "blocks": [
+        {
+          "type": "hero",
+          "compact": true,
+          "eyebrow": "Case study: Notion System",
+          "headline": "Notion Operations Hub",
+          "subhead": "A Notion workspace for a small program team: linked Projects, Tasks, SOP Library and Meeting Notes databases, with progress and task-count rollups and due-date formulas.",
+          "cta": {"label": "Open the hub in Notion", "href": "https://app.notion.com/p/41078edb176c80e4b146ef0dc42f8c90"},
+          "note": "All projects, tasks, SOPs and meeting notes in the hub are sample content."
+        },
+        {
+          "type": "split",
+          "title": "The problem",
+          "body": "Small program teams often keep tasks in chat threads, procedures in people's heads, and meeting decisions in scattered notes.\n\nWork gets missed, new members ask the same questions, and nobody can see at a glance how a project is going.",
+          "panel": {"value": "4", "label": "linked databases: Projects, Tasks, SOP Library and Meeting Notes."}
+        },
+        {
+          "type": "split",
+          "reverse": true,
+          "title": "What I built",
+          "body": "- **Projects:** status, due date and owner, with Progress and Task Count rollups, and Days Left and Health formulas\n- **Tasks:** priority, due date, assignee and a Done checkbox, linked to a project and to the SOP that explains it, with Overdue and Status Label formulas\n- **SOP Library:** four step-by-step SOPs with checklists (partner onboarding, monthly donation records, training preparation, weekly team meeting)\n- **Meeting Notes:** a weekly meeting template and one sample set of notes",
+          "image": {"src": "img/hub-progress.jpg", "alt": "Projects database with Task Count and Progress rollups and the Days Left formula"}
+        },
+        {
+          "type": "split",
+          "title": "How it works",
+          "body": "1. Each piece of work is a task linked to its project, so the project's progress and task count update on their own as tasks are checked off.\n2. A task that follows a routine process links to its SOP, so whoever picks it up can open the steps from the task itself.\n3. Each week, the team copies the meeting template, reviews overdue and high-priority tasks, and adds every action item back to Tasks with an owner and due date.",
+          "image": {"src": "img/hub-sop.jpg", "alt": "A sample SOP from the SOP Library with a step-by-step checklist"}
+        },
+        {
+          "type": "text",
+          "title": "Results",
+          
+          "body": "- The sample hub has 4 projects, 9 tasks, 4 SOPs and a meeting template, with every task linked to a project\n- The SOPs are based on processes I ran as a Program Coordinator: partner records, donation logs and train-the-trainer sessions"
+        },
+        {
+          "type": "cta",
+          "title": "See more of my work",
+          "text": "Automation, dashboards, Notion systems and web apps.",
+          "cta": {"label": "Back to all work", "href": "/#work"}
+        }
+      ]
+    },
+    {
+      "path": "/work/cafe-pos-system",
+      "title": "Café POS System | Dennis Dionisio",
+      "description": "A full-stack point-of-sale web app for small cafés with an order-completed webhook for n8n or Zapier.",
+      "blocks": [
+        {
+          "type": "hero",
+          "compact": true,
+          "eyebrow": "Case study: Web App (in progress)",
+          "headline": "Café POS System (Web App and n8n Webhook)",
+          "subhead": "A full-stack point-of-sale app for small cafés with PIN sign-in, orders, refunds, loyalty records, a sales dashboard, and an order-completed webhook for n8n or Zapier.",
+          "cta": {"label": "Live demo", "href": "https://cafe-pos-7xli.onrender.com/"},
+          "cta_secondary": {"label": "View the code", "href": "https://github.com/siuu3p/Cafe-POS-System"},
+          "note": "Free hosting, so the first load can take up to a minute. Built with AI assistance."
+        },
+        {
+          "type": "split",
+          "title": "The problem",
+          "body": "Small cafés need a simple way to take orders, keep customer records and see daily sales.\n\nMost also want completed orders to flow into the tools they already use, like a sales sheet or a team chat, without manual copying.",
+          "panel": {"value": "1 webhook", "label": "sends every completed order to n8n or Zapier, with retries."}
+        },
+        {
+          "type": "split",
+          "reverse": true,
+          "title": "What I built",
+          "body": "A full-stack café point-of-sale web app, built with AI assistance in Replit. I planned the features, directed the build, worked on it locally, and tested and deployed it.\n\n- Staff sign in with a four-digit PIN, build orders with modifiers, attach a customer and payment method, and complete or refund orders\n- Administrators manage employees, products and modifiers, and monitor webhook delivery\n- A dashboard shows today's order count and sales\n- Customer records are kept by phone number with a loyalty points balance",
+          "image": {"src": "img/pos-checkout.jpg", "alt": "Checkout screen with the product grid and the current order, using sample data"}
+        },
+        {
+          "type": "split",
+          "title": "How it works",
+          "body": "When an order is completed, the app sends an order.completed event to a webhook address, such as an n8n workflow. From there the order can be logged to Google Sheets, posted to Slack, or used to send a receipt.\n\n- The order and its event are saved together, so no completed order is missed\n- If the webhook is unavailable, the event is kept and retried later\n- Staff PINs are stored as secure hashes, and prices are always calculated on the server\n\n### Tools\nReact, TypeScript and Vite. Node.js and Express. PostgreSQL with Drizzle ORM. n8n or Zapier. Replit and Render.",
+          "image": {"src": "img/pos-automation.jpg", "alt": "Automation screen listing order.completed webhook deliveries"}
+        },
+        {
+          "type": "text",
+          "title": "Results so far",
+          
+          "body": "- Tested end to end: install, database setup, production build, and a smoke test covering first-admin setup, adding a product, placing an order and the dashboard\n- Deployed and live on Render with a PostgreSQL database"
+        },
+        {
+          "type": "cta",
+          "title": "See more of my work",
+          "text": "Automation, dashboards, Notion systems and web apps.",
+          "cta": {"label": "Back to all work", "href": "/#work"}
+        }
+      ]
+    },
+    {
+      "path": "/work/liturgical-bible-study",
+      "title": "Liturgical Bible Study Guides | Dennis Dionisio",
+      "description": "A free website of verse-by-verse Sunday study guides in English and Tagalog, drafted weekly by a Claude Code routine.",
+      "blocks": [
+        {
+          "type": "hero",
+          "compact": true,
+          "eyebrow": "Passion project (in progress)",
+          "headline": "Liturgical Bible Study Guides",
+          "subhead": "A free website of verse-by-verse Sunday study guides in English and Tagalog, with a weekly Claude Code routine that drafts each guide for my approval.",
+          "cta": {"label": "Visit the site", "href": "https://liturgicalbiblestudy.pages.dev/"}
+        },
+        {
+          "type": "split",
+          "title": "The problem",
+          "body": "A parish Bible study group needs a simple guide for each Sunday's readings, with questions that work for all ages, in English or Tagalog. Writing one by hand every week takes hours.\n\nThe guides are for families, catechists and Bible study groups, so every question has to be answerable from the verse itself, even by children.",
+          "panel": {"value": "55", "label": "draft guides ready, November 2026 to November 2027."}
+        },
+        {
+          "type": "split",
+          "reverse": true,
+          "title": "What I built",
+          "body": "- A static website with one page per Sunday, covering the Gospel, First Reading and Second Reading\n- Full verse text (World English Bible, public domain), 2 to 3 simple questions per verse, and one context note per verse\n- An English and Tagalog switch, a print layout, and free PDFs for each approved guide\n- A Claude Code skill that drafts a guide from a USCCB readings link",
+          "image": {"src": "img/bible-tagalog.jpg", "alt": "A Sunday study guide shown in Tagalog"}
+        },
+        {
+          "type": "steps",
+          "title": "How it works",
+          "items": [
+            {"title": "Draft", "text": "Every Sunday at 8:00 PM Manila time, a scheduled Claude Code routine drafts next Sunday's guide into a private Google Doc."},
+            {"title": "Review", "text": "I review it in English and Tagalog and reply approve with the date."},
+            {"title": "Publish", "text": "Only approved guides are published on Cloudflare Pages. Drafts stay private."}
+          ]
+        },
+        {
+          "type": "text",
+          "title": "Status and results",
+          
+          "body": "The site is live with its first approved guide (November 15, 2026, Thirty-third Sunday in Ordinary Time).\n\n- A full year of Sunday guides drafted ahead of time, so the group always has next week's guide ready\n- A human review step on every guide: nothing AI-drafted goes public unchecked\n\n### Tools\nClaude Code (skill and scheduled cloud routine), Google Drive connector, Cloudflare Pages."
+        },
+        {
+          "type": "cta",
+          "title": "See more of my work",
+          "text": "Automation, dashboards, Notion systems and web apps.",
+          "cta": {"label": "Back to all work", "href": "/#work"}
+        }
+      ]
+    }
+  ]
+}
